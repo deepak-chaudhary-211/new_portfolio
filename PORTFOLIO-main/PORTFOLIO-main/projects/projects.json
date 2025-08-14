@@ -1,0 +1,33 @@
+[
+  {
+    "name": "ComplierX",
+    "desc": "CompilerX is a multi-language online code compiler and execution platform that allows users to write, run, and debug code in multiple programming languages directly in the browser.",
+    "image" : "compiler",
+    "category": "basicweb",
+    "links": {
+      "view": "https://github.com/deepak-chaudhary-211/compiler",
+      "code": "https://github.com/deepak-chaudhary-211/compiler"
+    }
+  },
+  {
+    "name": "AutoQuizz",
+    "desc": "AutoQuizz is an intelligent quiz generation platform that automatically creates quizzes from any provided text, document, or dataset. Built using HTML, CSS, and JavaScript.",
+    "image": "autoquizz",
+    "category": "basicweb",
+    "links": {
+      "view": "https://github.com/deepak-chaudhary-211/AutoQuizz",
+      "code": "https://github.com/deepak-chaudhary-211/AutoQuizz/tree/main/AutoQuizz-main/AutoQuizz-main"
+    }
+  },
+  {
+    "name": "School Management",
+    "desc": "The School Management System is an all-in-one platform that simplifies and automates school operations. It manages student admissions, attendance, grading, fee payments, and teacher scheduling. Built with c++.",
+    "image": "school",
+    "category": "basicweb",
+    "links": {
+      "view": "https://github.com/deepak-chaudhary-211/school-management",
+      "code": "https://github.com/deepak-chaudhary-211/school-management"
+    }
+  }
+  
+]
